@@ -1,1 +1,1 @@
-https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/How%20to%20Build
+https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/extras/How%20to%20Build
